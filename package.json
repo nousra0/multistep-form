@@ -1,0 +1,26 @@
+{
+  "name": "multistep-form",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vee-validate/yup": "^4.12.4",
+    "bootstrap": "^5.3.3",
+    "country-flag-icons": "^1.6.12",
+    "country-region-data": "^4.0.0",
+    "libphonenumber-js": "^1.12.36",
+    "vee-validate": "^4.12.4",
+    "vue": "^3.4.21",
+    "vue-tel-input": "^9.6.0",
+    "yup": "^1.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.1.6"
+  }
+}
